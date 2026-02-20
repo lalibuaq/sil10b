@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_sil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_10b_sil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 529772,
+  "files": [
+    "58.png",
+    "agua-resized.jpg",
+    "agua.mp3",
+    "favicon.ico",
+    "frijoles-resized.jpg",
+    "frijoles.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "maiz-resized.jpg",
+    "maiz.mp3",
+    "prelit_10b_sil.jclic",
+    "prelit_10b_sil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "queso-resized.jpg",
+    "queso.mp3",
+    "torta-resized.jpg",
+    "torta.mp3",
+    "tortillas-resized.jpg",
+    "tortillas.mp3"
+  ]
+}
